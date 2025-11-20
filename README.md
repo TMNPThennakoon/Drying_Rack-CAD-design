@@ -223,4 +223,3 @@ This project is open source and available for educational and personal use. Plea
 Made with ❤️ and SolidWorks
 
 </div>
-
